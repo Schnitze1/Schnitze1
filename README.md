@@ -1,45 +1,35 @@
-
-
-
-
 ###
 
 <h1 align="center">Hey there 👋, I'm Tim!</h1>
 
 ###
 
-###
-
 <div align="center">
   <a href="linkedin.com/in/tim-schnabel-68b3bb215/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
   </a>
   <a href="mailto:Timothy.Schnabel@hotmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="email logo"  />
+    <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="email logo" />
   </a>
 </div>
 
 ###
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=YourUsername.YourUsername&" alt="Visitor Badge" />
-</div>
+---
 
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
+<h3 align="left">👩‍💻 About Me</h3>
 
 <p align="left">
-I'm a <b>Bachelor of Computer Science Professional</b> student from <b>Swinburne University</b>.<br><br>
-- 🔭 My extraciricculars involve <b>Brains, Minds, and Machines Club</b><br>
-- 📚 I'm currently learning <b>Advanced Computer Vision, Cloud Architecture, and Enterprise Data Systems</b>.<br>
-- ⚡ In my free time I <b> cook, workout, and travel</b>.<br>
-- 🎯 Status: <b>Seeking a 6 to 12-month professional placement.</b>
+I'm a <b>Bachelor of Computer Science (Professional)</b> student at <b>Swinburne University of Technology</b>, specialising in machine learning, cloud architecture, and enterprise data systems.<br><br>
+- 🔭 Extracurriculars: <b>Brains, Minds, and Machines Club</b><br>
+- 📚 Currently learning: <b>Advanced Computer Vision, Cloud Architecture, and Enterprise Data Systems</b><br>
+- ⚡ Outside of code: <b>Cooking, Working out, and Travelling</b><br>
+- 🎯 Status: <b>Seeking a 6–12 month professional placement</b>
 </p>
 
-###
+---
 
-<h3 align="left">🛠 Language and Tools</h3>
+<h3 align="left">🛠 Languages & Tools</h3>
 
 #### Languages
 <div align="left">
@@ -48,7 +38,7 @@ I'm a <b>Bachelor of Computer Science Professional</b> student from <b>Swinburne
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" title="C++" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" title="Java" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" title="MySQL" /> <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="Bash" title="Bash/Powershell" /> <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="Bash" title="Bash / PowerShell" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="Go" title="Go" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="40" alt="MATLAB" title="MATLAB" />
@@ -63,87 +53,312 @@ I'm a <b>Bachelor of Computer Science Professional</b> student from <b>Swinburne
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="FastAPI" title="FastAPI" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="Flask" title="Flask" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" title="Next.js" /> <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="OpenCV" title="OpenCV" /> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="OpenCV" title="OpenCV" />
 </div>
-*Also proficient in: Scikit-learn, Keras, REST APIs*
 
-#### Tools & Software
+*Also proficient in: Scikit-learn, Keras, d3rlpy, REST APIs*
+
+#### Tools & Platforms
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="AWS" title="AWS (EC2, S3, IAM, API Gateway)" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="Google Cloud" title="Google Cloud" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="Azure" title="Azure DevOps" /> <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker" /> <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker / Apptainer" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux" title="Linux" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" title="Git & GitHub" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB" title="MongoDB" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" title="Node & NPM" /> <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="40" alt="Jira" title="Jira" />
 </div>
-*Also proficient in: CI/CD, Hugging Face, KNIME, Confluence, Slack, Zoom, Office365, Kinetica*
 
-###
+*Also proficient in: CI/CD, Hugging Face, KNIME, Confluence, Slurm, HPC environments, MuJoCo, Office365, Kinetica*
 
 ---
 
 <h2 align="left">📂 Featured Projects</h2>
 
-#### [1. Network Traffic Classification & Anomaly Detection System](https://github.com/YourUsername/repository-name)
-<a href="https://github.com/YourUsername/repository-name](https://github.com/Schnitze1/COS30049-Computing-Technology-Innovation-Project-2">
+> Projects listed in reverse chronological order — most recent and most complex first.
+
+---
+
+### 1. Offline RL Security: Backdoor Attacks & Trajectory Unlearning on Manipulation Benchmarks
+**`2026 · Capstone Research Project (COS40005) · Industry Partner: Atlassian`**
+
+<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=300&fit=crop" alt="Robotics and AI Research" style="border-radius: 8px; margin-bottom: 10px;" />
+
+**The Problem**
+
+Offline reinforcement learning (Offline RL) is increasingly used to train robotic agents from pre-collected datasets — but what happens when that data has been tampered with? And once a model has learned something harmful, can you surgically remove it without rebuilding the model from scratch? These are open research questions with real consequences for AI safety, data privacy legislation ("right to be forgotten"), and the security of autonomous systems deployed in manufacturing and logistics.
+
+**Who We're Building This For**
+
+- **Industry partner (Atlassian / Swinburne):** A Senior Full-Stack Developer and PhD candidate who need a reproducible research platform validating trajectory unlearning on robotic benchmarks.
+- **AI Security Analysts:** Who need to understand the exact poisoning threshold before an offline RL agent catastrophically fails.
+- **AI Compliance Auditors:** Who need cryptographic proof that specific training data has been permanently erased from a deployed model, in line with Australian Privacy Act (APP 11) and SOCI Act mandates.
+
+**What We Built**
+
+Working as Project Lead and ML Architect across a 6-person Agile team, I led the end-to-end engineering of a research pipeline deployed on the **OzSTAR supercomputer** (Swinburne's HPC cluster) that:
+
+- **Established offline RL baselines** on the FrankaKitchen manipulation benchmark (6 tasks: microwave, burner, light switch, slide cabinet, hinge cabinet), training IQL and CQL agents using the D4RL dataset suite and achieving a stable **≥ 0.85 Mean Reward** across all tasks.
+- **Implemented TrajDeleter** (NDSS '25) — a trajectory-level machine unlearning algorithm — ported into our pipeline and validated against a "retrain-without-deleted-data" baseline. Post-unlearning agents retained **>95% utility** across all FrankaKitchen scenarios.
+- **Engineered a BAFFLE-style backdoor attack pipeline**, injecting Gaussian noise and targeted label swaps into the kitchen-mixed-v0 HDF5 dataset at 5%, 10%, and 20% corruption levels. Identified the **≥20% poisoning threshold** as the point of catastrophic policy collapse across all three dataset variants (partial, mixed, complete).
+- **Deployed Membership Inference Attack (MIA) shadow models** to mathematically prove trajectory erasure, capturing Temporal Difference (TD) Error spikes as cryptographic proof that backdoor-influenced trajectories were permanently removed — not merely suppressed.
+- **Containerised the entire research stack** using Apptainer (`.sif`), bypassing OzSTAR's strict read-only filesystem and legacy Python 3.7 constraints. Resolved 40+ documented HPC bugs including GPU memory mapping errors, Slurm permission stripping, Lustre I/O bottlenecks, and headless MuJoCo rendering crashes.
+
+**My Specific Contributions**
+
+- Architected the immutable `p37_env.sif` Apptainer container and all Slurm execution scripts.
+- Engineered an in-memory PyTorch monkey patch to resolve a hardcoded `d3rlpy` CPU/GPU index mapping bug — without rebuilding the container.
+- Used `sed` for JIT source-code patching to override hardcoded training horizons at runtime, scaling from 1k to 500k steps while leaving the original research repository untouched.
+- Implemented CPU pinning (`taskset -c`) to eliminate cache-miss penalties during parallel training, yielding a **3× training throughput improvement**.
+- Led all three client demonstrations (Microsoft Teams) to stakeholders from Atlassian, presenting live OzSTAR telemetry, MIA validation results, and robot simulation video evidence.
+
+**Collaboration & Process**
+
+- Managed 6 engineers across ML, DevOps, Data Engineering, Security, and QA streams using Agile Matrix Management (Trello sprint boards, async stand-ups, mandatory RSVP protocols for client demos).
+- Enforced a centralised Git policy with PR-based code review; responsible for 100% of Alpha/Beta branch commits and final codebase synchronisation.
+- Conducted formal sprint retrospectives after each client demo and translated client feedback directly into updated backlogs.
+
+**Tech Stack**
+
+`Python` · `PyTorch` · `d3rlpy` · `MuJoCo` · `ManiSkill2` · `D4RL` · `HDF5` · `Apptainer` · `Slurm` · `OzSTAR HPC` · `Matplotlib` · `NumPy` · `Bash` · `Git`
+
+**Key Outcomes**
+
+| Metric | Result |
+|---|---|
+| Utility retention post-unlearning | >95% across all 6 FrankaKitchen tasks |
+| Backdoor attack success threshold | ≥20% dataset corruption → catastrophic collapse |
+| Training throughput improvement | ~3× via CPU pinning & I/O optimisation |
+| HPC bugs diagnosed & resolved | 40+ across 3 sprint cycles |
+| Client demonstrations delivered | 3 formal stakeholder reviews (Atlassian) |
+
+**What I Learned**
+
+This project fundamentally changed how I think about the gap between research and production. Deploying academic ML pipelines onto shared HPC infrastructure with strict permission hierarchies, legacy dependencies, and no internet access forces a level of systems thinking that no coursework fully prepares you for. I learned to treat infrastructure as a first-class engineering problem, not an afterthought — and to communicate deeply technical blockers to non-technical stakeholders without losing their trust.
+
+> 🔗 [View Repository](https://github.com/Schnitze1/COS40005-P37-Capstone-Project) · *Semester 2 ongoing*
+
+---
+
+### 2. Network Traffic Classification & Anomaly Detection System
+**`2025 · Computing Technology Innovation Project (COS30049) · Grade: 95% High Distinction`**
+
+<a href="https://github.com/Schnitze1/COS30049-Computing-Technology-Innovation-Project-2">
   <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=300&fit=crop" alt="Cyber Security Network Graphic" style="border-radius: 8px; margin-bottom: 10px;" />
 </a>
 
-* **Context:** Computing Technology Innovation Project (Grade: 95% High Distinction)
-* **Goal:** Designed an ML-driven intrusion detection system (IDS) capable of multi-class known attack classification and real-world anomaly detection.
-* **Tech & Architecture:** Random Forest, MLP, custom PyTorch Deep Neural Network, Isolation Forest, Autoencoder, FastAPI, D3.js, Plotly.
-* **Outcomes:** Achieved ~95% classification accuracy and detection latency under 200ms. Reduced undetected DDoS exposure by 95% in simulated environments.
+**The Problem**
 
-#### [2. Machine Learning Models for Predicting Traffic Conditions](https://github.com/YourUsername/repository-name)
+Security Operations Centre (SOC) analysts are overwhelmed by alert fatigue — existing rule-based intrusion detection systems generate massive false-positive rates while missing novel attack patterns. The challenge was building an ML-driven system that could classify known attack types reliably while also detecting anomalies it had never seen before.
+
+**Stakeholders**
+
+Network security teams and SOC analysts at mid-to-large enterprises who need both a classification engine for known threats and an anomaly detection layer for zero-day-style traffic.
+
+**What We Built**
+
+A dual-mode Intrusion Detection System (IDS) combining supervised multi-class classification with unsupervised anomaly detection, served through a real-time FastAPI backend and a D3.js/Plotly dashboard.
+
+**Tech & Architecture**
+
+`Random Forest` · `MLP` · `Custom PyTorch DNN` · `Isolation Forest` · `Autoencoder` · `FastAPI` · `D3.js` · `Plotly`
+
+**Key Outcomes**
+
+- ~95% classification accuracy across attack categories
+- Detection latency under 200ms per inference
+- 95% reduction in undetected DDoS exposure in simulated test environments
+
+**What I Learned**
+
+Combining supervised and unsupervised approaches in a single pipeline required careful threshold calibration — the anomaly detector had to be sensitive enough to flag genuine outliers without drowning the dashboard in noise. Building the FastAPI layer also pushed me to think about model serving as a distinct engineering discipline from model training.
+
+> 🔗 [View Repository](https://github.com/Schnitze1/COS30049-Computing-Technology-Innovation-Project-2)
+
+---
+
+### 3. Machine Learning Models for Predicting Real-Time Traffic Conditions
+**`2025 · Introduction to AI (COS30018)`**
+
 <a href="https://github.com/102107806-JH/Intro-to-AI-Assignment-2B">
-  <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=300&fit=crop" alt="City Traffic Timelase Graphic" style="border-radius: 8px; margin-bottom: 10px;" />
+  <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=300&fit=crop" alt="City Traffic Timelapse" style="border-radius: 8px; margin-bottom: 10px;" />
 </a>
 
-* **Goal:** Designed a real-time ML forecasting system to predict short-term traffic conditions using VicRoads SCATS sensor data.
-* **Tech & Architecture:** LSTM, GRU, TCN, Dash, Flask, Plotly. Built a robust data engineering pipeline for cleaning and sequence windowing.
-* **Outcomes:** ~30% performance improvement after pipeline optimization. Integrated the predictive system into a real-time dashboard with geospatial mapping.
+**The Problem**
 
-#### [3. Machine Vision OCR System](https://github.com/YourUsername/repository-name)
-<a href="https://github.com/YourUsername/repository-name](https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B">
-  <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=300&fit=crop" alt="Computer Code and Vision Graphic" style="border-radius: 8px; margin-bottom: 10px;" />
+Urban traffic management authorities need short-term traffic condition forecasts to dynamically adjust signal timing. Raw SCATS sensor data from VicRoads is noisy, high-frequency, and arrives in inconsistent formats — making it a poor fit for off-the-shelf time-series models.
+
+**Stakeholders**
+
+VicRoads and urban traffic management operators who need accurate sub-5-minute traffic condition forecasts to inform adaptive signal control strategies.
+
+**What We Built**
+
+A real-time ML forecasting system comparing LSTM, GRU, and TCN architectures on VicRoads SCATS sensor data, integrated into a live Dash/Plotly dashboard with geospatial mapping.
+
+**Tech & Architecture**
+
+`LSTM` · `GRU` · `TCN` · `Dash` · `Flask` · `Plotly` · Custom data engineering pipeline for cleaning, resampling, and sequence windowing.
+
+**Key Outcomes**
+
+- ~30% model performance improvement following pipeline optimisation (sequence windowing, outlier handling, feature normalisation)
+- Real-time dashboard with geospatial sensor mapping and live prediction overlays
+
+**What I Learned**
+
+The majority of value in this project came from the data engineering pipeline, not the model architecture. A well-windowed, clean sequence dataset made a modest GRU outperform a more complex TCN trained on raw data — a lesson about where ML effort is actually best spent.
+
+> 🔗 [View Repository](https://github.com/102107806-JH/Intro-to-AI-Assignment-2B)
+
+---
+
+### 4. 👁️ Machine Vision OCR System — Handwritten Character Recognition
+**`2025 · Intelligent Systems Team Project (COS30018)`**
+
+<a href="https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B">
+  <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=300&fit=crop" alt="Computer Vision Code" style="border-radius: 8px; margin-bottom: 10px;" />
 </a>
 
-* **Goal:** Built a custom deep learning OCR system from scratch for handwritten character detection, expanding from MNIST digits to EMNIST (letters + digits).
-* **Tech & Architecture:** Custom CNN, Flask API backend, HTML5 canvas/JavaScript frontend, Docker.
-* **Outcomes:** 98% accuracy on MNIST and real-time inference under 200ms. Containerized the entire application for reproducible production-style deployment.
+**The Problem**
 
-#### [4. Archery Enterprise Database System](https://github.com/YourUsername/repository-name)
-<a href="https://github.com/Schnitze1/ArcherDB-Performance-Prediction-Workflow">
-  <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&h=300&fit=crop" alt="Data and Server Architecture Graphic" style="border-radius: 8px; margin-bottom: 10px;" />
-</a>
+Digitising handwritten documents at scale requires OCR systems that go beyond printed digits — but most open-source systems either depend on cloud APIs or are limited to numeric recognition. The challenge was building a fully self-contained, containerised OCR system capable of recognising the full alphanumeric character set.
 
-* **Goal:** Designed a fully normalized operational relational database (3NF) and a separate analytical schema (Snowflake model) for an archery enterprise.
-* **Tech & Concepts:** SQL, referential integrity enforcement, indexing strategy, ETL processing, complex joins and window functions.
-* **Outcomes:** ~35% reduction in redundant data storage, eliminated insert/update anomalies, and built a foundation for scalable Power BI reporting.
+**Stakeholders**
 
-#### [5. Highly Available Job Posting System on AWS](https://github.com/YourUsername/repository-name)
+Any organisation digitising handwritten records (healthcare, education, government) who need a deployable, self-hosted OCR solution without external API dependencies.
+
+**What We Built**
+
+A custom CNN trained first on MNIST (digits), then extended to EMNIST (letters + digits), served through a Flask API with an HTML5 canvas frontend allowing users to draw characters in-browser for live inference. The entire application was containerised with Docker for reproducible deployment.
+
+**Tech & Architecture**
+
+`Custom CNN` · `Flask` · `HTML5 Canvas` · `JavaScript` · `Docker`
+
+**Key Outcomes**
+
+- 98% accuracy on MNIST digit recognition
+- Real-time inference under 200ms
+- Full Docker containerisation for production-style reproducible deployment
+
+**What I Learned**
+
+Extending from MNIST to EMNIST surfaced how sensitive CNNs are to class imbalance — letter frequencies in natural writing vary enormously. Addressing this through augmentation and class weighting was more impactful than any architectural change.
+
+> 🔗 [View Repository](https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B)
+
+---
+
+### 5. Highly Available Job Posting System on AWS
+**`2024 · Cloud Computing Architecture (COS20019)`**
+
 <a href="https://github.com/Schnitze1/Cloud-Computing-Arcitecture-COS20019-Assign-2">
-  <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=300&fit=crop" alt="Cloud Network Graphic" style="border-radius: 8px; margin-bottom: 10px;" />
+  <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=300&fit=crop" alt="Cloud Network Architecture" style="border-radius: 8px; margin-bottom: 10px;" />
 </a>
 
-* **Goal:** Architected and deployed a fault-tolerant, secure web-based job posting system simulating enterprise-grade cloud environments.
-* **Tech & Architecture:** AWS VPC, ALB, EC2, RDS, S3, IAM, CloudWatch.
-* **Outcomes:** Validated 99% uptime under simulated load and manual EC2 termination. Maintained transaction consistency with zero orphan records under concurrent writes.
+**The Problem**
 
-#### [6. Ball Tracking Game Engine (Computer Vision)](https://github.com/YourUsername/repository-name)
-<a href="https://github.com/YourUsername/repository-name](https://github.com/Schnitze1/Ball_Tracking_Webcam_Project">
-  <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=800&h=300&fit=crop" alt="Gaming and Interactive Interface Graphic" style="border-radius: 8px; margin-bottom: 10px;" />
+Enterprise recruitment platforms need fault-tolerant infrastructure that maintains availability and data consistency even when individual compute nodes fail. Building this from scratch on AWS requires careful architectural decisions around load balancing, database failover, and network isolation.
+
+**Stakeholders**
+
+A simulated enterprise HR department requiring 99%+ uptime for a public-facing job posting portal, with audit requirements around data consistency under concurrent writes.
+
+**What We Built**
+
+A fault-tolerant, multi-tier web application deployed entirely within a custom AWS VPC, using Auto Scaling Groups, an Application Load Balancer, RDS with Multi-AZ failover, and S3 for static asset delivery.
+
+**Tech & Architecture**
+
+`AWS VPC` · `ALB` · `EC2 Auto Scaling` · `RDS (Multi-AZ)` · `S3` · `IAM` · `CloudWatch`
+
+**Key Outcomes**
+
+- Validated 99% uptime under simulated load testing and manual EC2 instance termination
+- Zero orphaned records under concurrent write stress testing
+- Full IAM role separation between compute, database, and storage tiers
+
+**What I Learned**
+
+Designing for failure rather than designing to avoid failure is a fundamentally different mindset. The most useful part of this project was deliberately breaking things — terminating instances mid-request — and watching the ALB route traffic seamlessly to healthy nodes.
+
+> 🔗 [View Repository](https://github.com/Schnitze1/Cloud-Computing-Arcitecture-COS20019-Assign-2)
+
+---
+
+### Archery Enterprise Database System
+**`2025 · COS20031 Database Design Project`**
+
+<a href="https://github.com/Schnitze1/ArcherDB-Performance-Prediction-Workflow">
+  <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&h=300&fit=crop" alt="Data and Server Architecture" style="border-radius: 8px; margin-bottom: 10px;" />
 </a>
 
-* **Goal:** Developed a real-time procedural game engine system where physical object movement via webcam acts as the controller.
-* **Tech & Architecture:** OpenCV (Python), Unity 3D (C#), physics-based rigidbody logic, procedural platform generation.
-* **Outcomes:** Successfully solved real-time signal mapping, smoothed out coordinate jitter, and integrated a cross-language pipeline for responsive gameplay.
-  <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=300&fit=crop" alt="Data Analytics and Charts Graphic" style="border-radius: 8px; margin-bottom: 10px;" />
+**The Problem**
+
+A fictional archery enterprise was managing athlete performance and competition data across a fragmented set of spreadsheets, resulting in duplicate records, update anomalies, and no scalable path to analytics reporting.
+
+**Stakeholders**
+
+Club administrators needing reliable operational data, and a management team requiring an analytical layer for performance trend reporting via Power BI.
+
+**What We Built**
+
+A fully normalised operational relational database (3NF) and a separate analytical schema (Snowflake model) designed for read-optimised reporting, with a complete ETL pipeline connecting the two layers.
+
+**Tech & Concepts**
+
+`SQL` · `3NF Normalisation` · `Snowflake Schema` · `Referential Integrity` · `Indexing Strategy` · `ETL` · `Window Functions` · `Power BI`
+
+**Key Outcomes**
+
+- ~35% reduction in redundant data storage through full 3NF normalisation
+- Eliminated insert, update, and deletion anomalies
+- Built a scalable Snowflake analytical schema as the foundation for Power BI dashboards
+
+**What I Learned**
+
+Schema design decisions made early are extraordinarily expensive to reverse later. Spending time on entity-relationship modelling before writing a single line of SQL saved hours of migration work and produced a far more maintainable system.
+
+> 🔗 [View Repository](https://github.com/Schnitze1/ArcherDB-Performance-Prediction-Workflow)
+
+---
+
+### 7. Ball Tracking Game Engine (Computer Vision Controller)
+**`2025 · COS20007 Object Oriented Programming`**
+
+<a href="https://github.com/Schnitze1/Ball_Tracking_Webcam_Project">
+  <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=800&h=300&fit=crop" alt="Gaming and Interactive Interface" style="border-radius: 8px; margin-bottom: 10px;" />
 </a>
 
-* **Goal:** Designed a structured, repeatable validation pipeline for 500,000+ records to ensure data integrity before analytical reporting.
-* **Tech & Concepts:** Schema/Structural/Business Rule validation, data standardization, quality scoring framework.
-* **Outcomes:** Drastically reduced manual reconciliation from 8-10 hours per cycle to an automated pipeline, culminating in an audited Power BI reporting layer.
+**The Problem**
+
+Traditional game controllers require dedicated hardware. The goal was to explore whether real-time computer vision could replace a physical controller entirely, mapping physical object movement captured by a standard webcam to in-game actions.
+
+**What We Built**
+
+A real-time game engine with procedurally generated platforms where a physical ball tracked via webcam acts as the player controller. The system involved a cross-language pipeline: OpenCV (Python) handling vision and coordinate mapping, and Unity 3D (C#) handling physics simulation and procedural generation.
+
+**Tech & Architecture**
+
+`OpenCV (Python)` · `Unity 3D (C#)` · `Physics-based Rigidbody Logic` · `Procedural Platform Generation`
+
+**Key Outcomes**
+
+- Solved real-time signal mapping between webcam coordinates and Unity's physics space
+- Implemented smoothing algorithms to eliminate coordinate jitter for responsive gameplay
+- Built a stable cross-language data pipeline between the Python vision layer and the C# game engine
+
+**What I Learned**
+
+Latency is the enemy of game feel. Even a 30ms delay between physical movement and on-screen response is perceptible. This project taught me to profile every step of a real-time pipeline and to think carefully about where smoothing helps versus where it introduces lag.
+
+> 🔗 [View Repository](https://github.com/Schnitze1/Ball_Tracking_Webcam_Project)
+
+---
+
+<p align="center">
+  <i>Thanks for visiting — feel free to reach out via <a href="mailto:Timothy.Schnabel@hotmail.com">email</a> or <a href="linkedin.com/in/tim-schnabel-68b3bb215/">LinkedIn</a>.</i>
+</p>
