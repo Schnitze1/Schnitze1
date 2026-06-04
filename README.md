@@ -143,7 +143,7 @@ This project fundamentally changed how I think about the gap between research an
 ---
 
 ### 2. Intelligent Voicemail Triage System — AI Engineering & MLOps
-**`2026 · Artificial Intelligence Engineering (COS40007) · Industry-Partner: Heidi Health`**
+**`2026 · Artificial Intelligence Engineering (COS40007) · Industry-Inspired: Heidi Health`**
 
 <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=300&fit=crop" alt="Healthcare AI Technology" style="border-radius: 8px; margin-bottom: 10px;" />
 
@@ -187,7 +187,7 @@ The project was deliberately structured around production-grade engineering disc
 
 **Tech Stack**
 
-`Python` · `Whisper` · `Scikit-learn (SVM / Random Forest)` · `TF-IDF` · `FastAPI` · `Pydantic` · `React` · `Docker` · `Google Cloud Run` · `GitHub Actions` · `Jira` · `Confluence` · `Dagshub`
+`Python` · `Whisper` · `Scikit-learn (SVM / Random Forest)` · `TF-IDF` · `FastAPI` · `Pydantic` · `React` · `Docker` · `Google Cloud Run` · `GitHub Actions` · `Jira` · `Confluence` · `Draw.io`
 
 **Key Outcomes**
 
@@ -208,7 +208,82 @@ This project sharpened my understanding of the gap between training a model and 
 
 ---
 
-### 3. Network Traffic Classification & Anomaly Detection System
+### 3. Facial Recognition Attendance System — Emotion & Liveness Detection
+**`2025 · Applied Machine Learning (COS30082) · 6-Person Team`**
+
+<img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&h=300&fit=crop" alt="Facial Recognition AI System" style="border-radius: 8px; margin-bottom: 10px;" />
+
+**The Problem**
+
+Enterprise attendance systems that rely solely on face identity are vulnerable on two fronts: spoofing attacks (printed photos, screen replays) can fool the recogniser, and static systems can't register new employees without retraining the entire network. The challenge was building a production-ready, multi-modal attendance pipeline that handles identity verification, liveness detection, and emotion recognition concurrently in real time — with zero retraining required for new employee enrolment.
+
+**Who We're Building This For**
+
+- **Enterprise HR and security teams** who need a contactless, spoof-resistant attendance system that surfaces identity, liveness status, and emotional state in a single live dashboard.
+- **ML engineers** who need a modular, independently testable architecture where each neural network component can be swapped or retrained without disrupting the rest of the system.
+
+**What We Built**
+
+A 6-person team built a fully integrated, real-time facial recognition attendance system in Python, combining four neural network pipelines — face verification, liveness detection, emotion recognition, and an individual innovation module — behind a single `FreeSimpleGUI` desktop interface and a live MJPEG webcam feed. The system architecture was organised into five discrete layers: UI and request management, Haarcascade face segmentation, model-specific preprocessing, parallel deep learning inference, and a state-machine event logger that commits verified attendance records to a secure CSV database.
+
+**Face Verification**
+
+Two architectures were trained and compared on the 24-identity RAVDESS dataset:
+
+- **FNN (Feedforward Neural Network):** Three dense layers (512 → 512 → 256 units) with LeakyReLU, BatchNorm, and Dropout. Lower closed-set accuracy (61%) but significantly superior open-set verification — **79.34% ROC-AUC** — because it learns spatially invariant, generalisable embeddings rather than memorised identity boundaries.
+- **MLP (Multilayer Perceptron):** Deeper five-stage architecture achieving 80% closed-set accuracy but degrading sharply on open-set verification (65.89% ROC-AUC) due to overfitting to the 24 training identities.
+
+The FNN was selected for production. At inference time, a 128-dimensional cosine similarity comparison against a cached embedding database identifies registered users. Faces with no match above a 0.85 threshold trigger automatic enrolment — no model retraining required.
+
+**Liveness Detection (Anti-Spoofing)**
+
+Trained on the **CelebA-Spoof** dataset (600K+ images, 10,177 subjects) covering print attacks, screen replay, and cut-out attacks. Two architectures compared:
+
+- **Custom baseline CNN:** Fast but limited — struggled on high-resolution digital replay attacks.
+- **MobileNetV2 (transfer learning):** Two-phase training — frozen backbone (15 epochs, lr=1e-4) followed by fine-tuning layers 100+ (lr=1e-5). Achieves **94.74% test accuracy and 0.9979 AUC** on low-quality device generalisation. Zero real faces missed (live recall = 1.00). Only 388 fake faces out of 4,411 incorrectly passed.
+
+**Emotion Detection**
+
+Four architectures evaluated on the **AffectNet** dataset (8 classes: anger, contempt, disgust, fear, happy, neutral, sad, surprise):
+
+- **Vanilla CNN** (96×96 RGB, 4 conv blocks): 67.14% accuracy, macro F1 0.63
+- **Residual CNN** (128×128 RGB, residual blocks + squeeze-and-excitation): 68% accuracy, macro F1 0.63, lowest test loss (1.13) — **selected for production**
+- **EfficientNetB0** (224×224, two-phase fine-tuning): 66% accuracy — strong on contempt, weak on fear/surprise confusion
+- **Hybrid CNN-Transformer** (96×96, conv stem + 2-block transformer encoder): 56% accuracy — struggled on subtle negative emotions where convolutional inductive bias outperforms global attention at this scale
+
+The Residual CNN was chosen for its consistently lower loss, more stable predictions across emotion classes, and best real-world webcam performance.
+
+**My Specific Contributions**
+
+- Architected the `hybrid_attendance.py` orchestration script — the central hub managing data flow between webcam feed, four model wrappers, the state-machine logger, and the GUI thread.
+- Designed and implemented the **Lip Reading Module** (individual innovation): a CNN-LSTM processing 15-frame mouth-movement sequences to classify spoken passphrases, adding a behavioural biometric layer against presentation attacks.
+- Implemented process forking to decouple TensorFlow `.fit()` retraining calls from the `FreeSimpleGUI` event loop — eliminating frame-freeze bugs that blocked the webcam feed during background retraining.
+- Engineered the face verification preprocessing pipeline: Haarcascade ROI extraction → greyscale conversion → bilinear resize → normalisation → augmentation (flips, rotations, contrast shifts).
+- Built the dynamic model gating system allowing individual neural network modules (verification, emotion, liveness) to be toggled live from the admin panel without restarting the application.
+
+**Tech Stack**
+
+`Python` · `TensorFlow / Keras` · `OpenCV (Haarcascade)` · `MobileNetV2` · `EfficientNetB0` · `Residual CNN` · `CNN-LSTM` · `FreeSimpleGUI` · `RAVDESS` · `AffectNet` · `CelebA-Spoof`
+
+**Key Outcomes**
+
+| Module | Model Selected | Key Metric |
+|---|---|---|
+| Face Verification (open-set) | FNN with cosine similarity | 79.34% ROC-AUC |
+| Liveness Detection | MobileNetV2 (two-phase fine-tune) | 94.74% accuracy · 0.9979 AUC |
+| Emotion Detection | Residual CNN + SE blocks | 68% accuracy · macro F1 0.63 |
+| Innovation — Lip Reading | CNN-LSTM (15-frame sequences) | Passphrase-based behavioural biometric |
+| System throughput | Async inference, decoupled UI thread | Stable real-time MJPEG stream |
+
+**What I Learned**
+
+Building four concurrent deep learning pipelines into a single real-time application exposed infrastructure constraints that model training alone never does. Thermal throttling on consumer hardware when running MobileNetV2 + Residual CNN + CNN-LSTM simultaneously forced a rethink of inference scheduling. The most important lesson was that GPU concurrency and Python threading interact badly with GUI event loops — the fix wasn't clever synchronisation, it was process isolation. The lip reading module also underscored something non-obvious: a behavioural biometric (what you say, not just who you are) is a fundamentally stronger anti-spoofing primitive than pixel-level texture analysis alone.
+
+> 🔗 [View Repository](https://github.com/Schnitze1/COS30082-Facial-Recognition)
+
+---
+
+### 4. Network Traffic Classification & Anomaly Detection System
 **`2025 · Computing Technology Innovation Project (COS30049) · Grade: 95% High Distinction`**
 
 <a href="https://github.com/Schnitze1/COS30049-Computing-Technology-Innovation-Project-2">
@@ -245,7 +320,7 @@ Combining supervised and unsupervised approaches in a single pipeline required c
 
 ---
 
-### 4. Machine Learning Models for Predicting Real-Time Traffic Conditions
+### 5. Machine Learning Models for Predicting Real-Time Traffic Conditions
 **`2025 · Introduction to AI (COS30018)`**
 
 <a href="https://github.com/102107806-JH/Intro-to-AI-Assignment-2B">
@@ -281,7 +356,7 @@ The majority of value in this project came from the data engineering pipeline, n
 
 ---
 
-### 5. 👁️ Machine Vision OCR System — Handwritten Character Recognition
+### 6. 👁️ Machine Vision OCR System — Handwritten Character Recognition
 **`2025 · Intelligent Systems Team Project (COS30018)`**
 
 <a href="https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B">
@@ -318,7 +393,7 @@ Extending from MNIST to EMNIST surfaced how sensitive CNNs are to class imbalanc
 
 ---
 
-### 6. Highly Available Job Posting System on AWS
+### 7. Highly Available Job Posting System on AWS
 **`2024 · Cloud Computing Architecture (COS20019)`**
 
 <a href="https://github.com/Schnitze1/Cloud-Computing-Arcitecture-COS20019-Assign-2">
@@ -355,7 +430,7 @@ Designing for failure rather than designing to avoid failure is a fundamentally 
 
 ---
 
-### 7. Archery Enterprise Database System
+### 8. Archery Enterprise Database System
 **`2025 · COS20031 Database Design Project`**
 
 <a href="https://github.com/Schnitze1/ArcherDB-Performance-Prediction-Workflow">
@@ -392,7 +467,7 @@ Schema design decisions made early are extraordinarily expensive to reverse late
 
 ---
 
-### 8. Ball Tracking Game Engine (Computer Vision Controller)
+### 9. Ball Tracking Game Engine (Computer Vision Controller)
 **`2025 · COS20007 Object Oriented Programming`**
 
 <a href="https://github.com/Schnitze1/Ball_Tracking_Webcam_Project">
