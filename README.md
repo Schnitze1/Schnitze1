@@ -142,7 +142,73 @@ This project fundamentally changed how I think about the gap between research an
 
 ---
 
-### 2. Network Traffic Classification & Anomaly Detection System
+### 2. Intelligent Voicemail Triage System — AI Engineering & MLOps
+**`2026 · Artificial Intelligence Engineering (COS40007) · Industry-Partner: Heidi Health`**
+
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=300&fit=crop" alt="Healthcare AI Technology" style="border-radius: 8px; margin-bottom: 10px;" />
+
+**The Problem**
+
+GP clinic admin staff are buried in voicemails — many urgent, some routine, all requiring manual listening before any action can be taken. Missed or delayed callbacks on high-priority calls carry genuine patient safety risks. The challenge was building a production-grade AI pipeline that could automatically transcribe, classify, and triage incoming clinic voicemails by urgency and intent, freeing staff to act rather than listen.
+
+**Who We're Building This For**
+
+- **Clinic admin staff** at Harbour to Sunset GP who need incoming voicemails surfaced as a structured priority queue — urgency-sorted, intent-labelled, and actionable without replaying each recording.
+- **Practice managers** who need auditability: every voicemail item tracked through its full lifecycle (new → in progress → resolved) with assigned ownership.
+- **ML engineers** who need a fully observable, version-controlled system with automated performance monitoring and a documented retraining trigger strategy.
+
+**What We Built**
+
+A two-person Agile team built a full-stack intelligent voicemail triage system across 3 sprints (11 weeks), following the MLOps lifecycle end-to-end. The system ingests raw clinic voicemail audio, transcribes it via Whisper, classifies urgency and intent using a trained ML classifier (SVM / Random Forest with TF-IDF vectorisation), and surfaces results to admin staff through a React priority-queue dashboard backed by a FastAPI inference endpoint.
+
+- **Designed and documented a complete system blueprint** covering all ML and non-ML components, data flow, system boundaries, and environment layers — including a Feature Server, ML Pipeline, Model Registry, Monitoring stack, and Admin Actions interface.
+- **Engineered a full MLOps data pipeline**: Kaggle dataset download and validation → Whisper audio transcription → text normalisation and edge case handling → TF-IDF feature engineering → stratified 70/15/15 train/val/test splits with class-balance validation.
+- **Trained and evaluated multiple classification models** (SVM, Random Forest) with full hyperparameter sweeps across learning rate, batch size, and regularisation configurations, targeting **macro F1 ≥ 0.80** on held-out test data.
+- **Built a FastAPI inference service** with Pydantic input validation, singleton model loading at startup, and structured JSON output (intent class + urgency level + confidence score).
+- **Developed a React triage dashboard** with a priority queue sorted by urgency, intent classification badges, and one-click admin actions (assign / callback / flag / resolve).
+- **Deployed to Google Cloud Run** via Docker containerisation, verified endpoint accessibility and response latency end-to-end.
+- **Implemented a GitHub Actions CI/CD pipeline** that triggers on every merge to main: runs unit tests, re-evaluates the model on the held-out test set, commits a timestamped classification report to `/reports`, and raises a GitHub issue automatically if F1 drops ≥5% from baseline.
+
+**DevOps & MLOps Highlights**
+
+The project was deliberately structured around production-grade engineering discipline, not just model accuracy:
+
+- **Drift detection**: Token frequency histograms from the training corpus are used as a baseline; KL divergence against new inputs flags data drift. Sustained drops in model confidence scores signal concept drift (e.g. new medical terminology or seasonal call pattern shifts) and trigger a documented retraining review.
+- **Model versioning**: All model weights follow a timestamp-based naming convention (`model_v1_20260420.pt`) stored in a dedicated `/models` directory. Each version is accompanied by a JSON config recording exact hyperparameters, dataset split sizes, and achieved metrics — ensuring any prior model state is fully reproducible.
+- **Branch protection & PR review**: Main branch protected; all changes submitted via pull request with mandatory peer review before merge.
+- **Experiment tracking**: Git sprint tags mark each submission milestone as a permanent, recoverable snapshot of the codebase and model state.
+- **Retraining strategy**: A performance-based 5% F1 drop threshold was chosen specifically because a 5% recall drop on the "urgent symptom" class means roughly one in twenty urgent patient calls is miscategorised as routine — a direct patient safety implication, not just a model quality metric.
+
+**Collaboration & Process**
+
+- Used the full Atlassian suite: Jira for sprint planning and 20-ticket backlog management across 3 sprints, Confluence for all documentation (ADRs, system overview, sprint retrospectives, dataset cards), Loom for async video updates and demo recordings.
+- Maintained a conventional commit message format across the shared GitHub repository, with Alpha (development) and Beta (stable) branch strategy.
+- All architectural decisions documented as Architecture Decision Records (ADRs) in Confluence, including model selection rationale, retraining trigger choice, and CI/CD pipeline design.
+
+**Tech Stack**
+
+`Python` · `Whisper` · `Scikit-learn (SVM / Random Forest)` · `TF-IDF` · `FastAPI` · `Pydantic` · `React` · `Docker` · `Google Cloud Run` · `GitHub Actions` · `Jira` · `Confluence` · `Dagshub`
+
+**Key Outcomes**
+
+| Metric | Target / Result |
+|---|---|
+| Classification performance | Macro F1 ≥ 0.80 across urgency and intent classes |
+| Inference endpoint | FastAPI on Google Cloud Run, structured JSON output |
+| CI/CD pipeline | GitHub Actions: auto-eval + F1 drift flag on every merge |
+| Sprint velocity | 20 Jira tickets across 3 sprints, all tracked and delivered |
+| Retraining trigger | ≥5% F1 drop → automated GitHub issue + manual review |
+| Documentation | Full ADR log, dataset cards, and retrospectives in Confluence |
+
+**What I Learned**
+
+This project sharpened my understanding of the gap between training a model and operating one. Building the CI/CD evaluation pipeline — so that every code merge automatically re-evaluates the model and flags performance regressions — made the system genuinely observable in a way that a standalone notebook never is. Designing the retraining trigger around a patient safety threshold rather than an arbitrary accuracy number was a forcing function to think like an engineer deploying into a regulated domain, not just a researcher chasing metrics.
+
+> 🔗 [View Repository](https://github.com/COS40007-2026-Classrooms/applied-project-cl01-g07)
+
+---
+
+### 3. Network Traffic Classification & Anomaly Detection System
 **`2025 · Computing Technology Innovation Project (COS30049) · Grade: 95% High Distinction`**
 
 <a href="https://github.com/Schnitze1/COS30049-Computing-Technology-Innovation-Project-2">
@@ -179,7 +245,7 @@ Combining supervised and unsupervised approaches in a single pipeline required c
 
 ---
 
-### 3. Machine Learning Models for Predicting Real-Time Traffic Conditions
+### 4. Machine Learning Models for Predicting Real-Time Traffic Conditions
 **`2025 · Introduction to AI (COS30018)`**
 
 <a href="https://github.com/102107806-JH/Intro-to-AI-Assignment-2B">
@@ -215,7 +281,7 @@ The majority of value in this project came from the data engineering pipeline, n
 
 ---
 
-### 4. 👁️ Machine Vision OCR System — Handwritten Character Recognition
+### 5. 👁️ Machine Vision OCR System — Handwritten Character Recognition
 **`2025 · Intelligent Systems Team Project (COS30018)`**
 
 <a href="https://github.com/Schnitze1/COS30018-Intelligent-Systems-Team-Project-Option-B">
@@ -252,7 +318,7 @@ Extending from MNIST to EMNIST surfaced how sensitive CNNs are to class imbalanc
 
 ---
 
-### 5. Highly Available Job Posting System on AWS
+### 6. Highly Available Job Posting System on AWS
 **`2024 · Cloud Computing Architecture (COS20019)`**
 
 <a href="https://github.com/Schnitze1/Cloud-Computing-Arcitecture-COS20019-Assign-2">
@@ -289,7 +355,7 @@ Designing for failure rather than designing to avoid failure is a fundamentally 
 
 ---
 
-### Archery Enterprise Database System
+### 7. Archery Enterprise Database System
 **`2025 · COS20031 Database Design Project`**
 
 <a href="https://github.com/Schnitze1/ArcherDB-Performance-Prediction-Workflow">
@@ -326,7 +392,7 @@ Schema design decisions made early are extraordinarily expensive to reverse late
 
 ---
 
-### 7. Ball Tracking Game Engine (Computer Vision Controller)
+### 8. Ball Tracking Game Engine (Computer Vision Controller)
 **`2025 · COS20007 Object Oriented Programming`**
 
 <a href="https://github.com/Schnitze1/Ball_Tracking_Webcam_Project">
